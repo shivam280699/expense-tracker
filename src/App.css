@@ -1,0 +1,42 @@
+/* Your new and improved app.css */
+
+/*
+  Use the @layer directive to tell Tailwind which "bucket" your
+  custom styles belong to. This helps prevent specificity issues.
+*/
+@layer components {
+  /* Style for all your form inputs and selects */
+  .form-input {
+    @apply w-full px-4 py-3 bg-white dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 text-sm font-medium placeholder-gray-500 dark:placeholder-gray-400;
+  }
+
+  /* Special styling for select elements */
+  .form-input select {
+    @apply bg-white dark:bg-gray-700;
+  }
+
+  /* Style for your primary action buttons */
+  .btn-primary {
+    @apply bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-semibold py-3 px-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-200 transform hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 dark:focus:ring-offset-gray-800;
+  }
+
+  /* Style for your secondary/cancel buttons */
+  .btn-secondary {
+    @apply bg-gray-100 hover:bg-gray-200 dark:bg-gray-700 dark:hover:bg-gray-600 text-gray-700 dark:text-gray-300 font-semibold py-3 px-6 rounded-xl transition-all duration-200 border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2 dark:focus:ring-offset-gray-800;
+  }
+
+  /* Form group styling for better spacing */
+  .form-group {
+    @apply space-y-2;
+  }
+
+  /* Label styling */
+  .form-label {
+    @apply block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2;
+  }
+
+  /* File input special styling */
+  .file-input {
+    @apply block w-full text-sm text-gray-500 dark:text-gray-400 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100 dark:file:bg-blue-900/20 dark:file:text-blue-400 dark:hover:file:bg-blue-900/30 file:cursor-pointer cursor-pointer;
+  }
+}
